@@ -1,1 +1,5 @@
-<template><main class="auth-layout"><slot/></main></template>
+<template>
+  <main class="auth-layout">
+    <slot />
+  </main>
+</template>

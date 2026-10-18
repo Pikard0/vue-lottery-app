@@ -3,7 +3,38 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "vite", "build": "vite build", "type-check": "vue-tsc -b", "preview": "vite preview", "lint": "eslint . --ext .ts,.vue" },
-  "dependencies": { "@vitejs/plugin-vue": "latest", "@vueuse/core": "latest", "pinia": "latest", "vite": "latest", "vue": "latest", "vue-router": "latest", "vee-validate": "latest", "yup": "latest" },
-  "devDependencies": { "@types/node": "latest", "eslint": "latest", "eslint-plugin-vue": "latest", "sass": "latest", "typescript": "latest", "vue-tsc": "latest" }
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "type-check": "vue-tsc -b",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .ts,.vue",
+    "lint:fsd": "eslint src --ext .ts,.vue",
+    "format": "prettier --write src package.json vite.config.ts README.md",
+    "format:check": "prettier --check src package.json vite.config.ts README.md"
+  },
+  "dependencies": {
+    "@primevue/themes": "latest",
+    "@vitejs/plugin-vue": "latest",
+    "@vueuse/core": "latest",
+    "pinia": "latest",
+    "pinia-plugin-persistedstate": "latest",
+    "primevue": "latest",
+    "vee-validate": "latest",
+    "vite": "latest",
+    "vue": "latest",
+    "vue-router": "latest",
+    "yup": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@typescript-eslint/parser": "^8.71.2",
+    "eslint": "latest",
+    "eslint-plugin-boundaries": "^7.2.0",
+    "eslint-plugin-vue": "latest",
+    "prettier": "^3.9.10",
+    "sass": "latest",
+    "typescript": "^5.7.2",
+    "vue-tsc": "^2.2.0"
+  }
 }
