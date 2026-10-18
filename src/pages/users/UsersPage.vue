@@ -3,7 +3,8 @@ import { computed, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useRoute, useRouter } from "vue-router";
 import { useUsersStore, type CreateUserDto } from "@/entities/user";
-import { AppButton, AppConfirmDialog, AppInput, AppTable } from "@/shared/ui";
+import { AppButton, AppConfirmDialog, AppInput } from "@/shared/ui";
+import { UsersTable } from "@/widgets/users-table";
 
 const store = useUsersStore();
 const { users, isLoading, error } = storeToRefs(store);
@@ -84,20 +85,7 @@ watch(() => route.fullPath, load);
     <p v-else-if="error" class="error state">
       {{ error }}
     </p>
-    <AppTable v-else>
-      <div class="user-grid">
-        <div v-for="user in users" :key="user.id" class="user-card">
-          <RouterLink class="user-main" :to="`/users/${user.id}`">
-            <img :src="user.image" alt="" />
-            <div>
-              <strong>{{ user.firstName }} {{ user.lastName }}</strong
-              ><small>{{ user.email }}</small
-              ><small>@{{ user.username }}</small>
-            </div> </RouterLink
-          ><button class="delete-button" title="Видалити" @click="deleteUser(user.id)">×</button>
-        </div>
-      </div>
-    </AppTable>
+    <UsersTable v-else :users="users" @remove="deleteUser" />
     <div class="pagination">
       <button :disabled="page === 1" @click="changePage(-1)">← Назад</button
       ><span>Сторінка {{ page }}</span

@@ -1,1 +1,1 @@
-export { default as LoginForm } from "@/views/LoginView.vue";
+export { default as LoginForm } from "./LoginForm.vue";

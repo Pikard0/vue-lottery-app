@@ -1,1 +1,1 @@
-export { default as UsersTable } from "@/shared/ui/AppTable.vue";
+export { default as UsersTable } from "./UsersTable.vue";

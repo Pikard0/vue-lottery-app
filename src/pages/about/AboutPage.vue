@@ -1,4 +1,16 @@
-<script setup lang="ts">
-import AboutView from "@/views/AboutView.vue";
-</script>
-<template><AboutView /></template>
+<template>
+  <section class="narrow">
+    <p class="eyebrow">ABOUT AUTHOR</p>
+    <h1>Я фізмат</h1>
+    <div class="card">
+      <h2>Студент групи 343-б</h2>
+      <p>Артем Поштаренко</p>
+      <h3>Technical skills</h3>
+      <div class="tags">
+        <span>Vue 3</span><span>TypeScript</span><span>Vue Router</span><span>Pinia</span
+        ><span>SCSS</span><span>REST API</span>
+      </div>
+      <a href="https://github.com/" target="_blank">GitHub акаунт ↗</a>
+    </div>
+  </section>
+</template>

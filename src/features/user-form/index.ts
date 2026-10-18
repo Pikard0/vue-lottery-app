@@ -1,1 +1,1 @@
-export { default as UserForm } from "@/views/UserEditView.vue";
+export { default as UserForm } from "./UserForm.vue";
