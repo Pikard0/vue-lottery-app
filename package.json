@@ -14,12 +14,12 @@
     "format:check": "prettier --check src package.json vite.config.ts README.md"
   },
   "dependencies": {
-    "@primevue/themes": "latest",
+    "@primevue/themes": "4.5.4",
     "@vitejs/plugin-vue": "latest",
     "@vueuse/core": "latest",
     "pinia": "latest",
     "pinia-plugin-persistedstate": "latest",
-    "primevue": "latest",
+    "primevue": "4.5.5",
     "vee-validate": "latest",
     "vite": "latest",
     "vue": "latest",
